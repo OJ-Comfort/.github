@@ -5,7 +5,7 @@ Welcome! This is where we develop **Connect**, our internal business system.
 ### About us
 
 [O&J Comfort](https://oj-comfort.dk/) is a Danish company working in building
-automation (CTS), fire safety and security. We plan, install and service
+CTS, fire safety and security. We plan, install and service
 everything from building management systems to fire alarms, fire ventilation,
 intruder alarms, access control and video surveillance.
 
